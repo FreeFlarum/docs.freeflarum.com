@@ -47,6 +47,8 @@ FreeFlarum services are not available to individuals or entities engaged in tax 
 FreeFlarum reserves the right to cancel or suspend forums that it deems detrimental to its quality of service or reputation, at its sole discretion.
 
 ### 2.12. Security Vulnerabilities
+Automated security scans and penetration tests are strictly forbidden without prior authorization from FreeFlarum. Violations may result in an automatic IP block.
+
 Users are required to promptly report any security vulnerabilities or bugs found in FreeFlarum's website or API by contacting our support team. For Flarum software-related issues, please refer to [Flarum's Security Policy](https://github.com/flarum/flarum/security).
 
 ### 2.13. Premium Extensions
@@ -111,4 +113,4 @@ Support: [https://freeflarum.com/support](https://freeflarum.com/support)
 
 ---
 
-Last updated: November 3, 2026
+Last updated: December 22, 2026

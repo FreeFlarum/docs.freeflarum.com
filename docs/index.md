@@ -1,5 +1,5 @@
 # Home
-![FreeFlarum Logo](https://raw.githubusercontent.com/FreeFlarum/freeflarum.com/master/overrides/assets/images/freeflarum-logo.svg)
+![FreeFlarum Logo](assets/images/freeflarum-logo.svg)
 
 
 Welcome to the FreeFlarum documentation! Here you can read helpful tutorials that will advice you in building your community!

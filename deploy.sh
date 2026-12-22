@@ -1,13 +1,7 @@
 #!/bin/bash
+set -eu
 cd "$(dirname "$0")"
-[ ! -d "env" ] && python -m venv env
 
-
-source env/bin/activate
-pip install -r requirements.txt
-
-
-for f in ./docs/*.yml
-do
-  python -m mkdocs build -f "$f"
-done
+[ -d env ] || python -m venv env
+env/bin/python -m pip install -r requirements.txt
+env/bin/python -m mkdocs build

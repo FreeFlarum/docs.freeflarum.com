@@ -17,9 +17,7 @@ jobs:
       - name: Build docs
         run: bash deploy.sh
       
-      - run: |
-          echo "docs.freeflarum.com" > ./build/CNAME
-          echo '<meta http-equiv="refresh" content="0; url=/en"/><a href="/en">Redirect</a>' > ./build/index.html
+      - run: echo "docs.freeflarum.com" > ./build/CNAME
 
       - name: Deploy to GitHub Pages 🚀
         uses: peaceiris/actions-gh-pages@v3
