@@ -68,7 +68,7 @@ If a terminated forum or user account is re-created one or multiple times, FreeF
 FreeFlarum may periodically review forums for presence of CSAM, spam or otherwise illegal content, and take appropriate action should a forum host this type of content.
 
 ### 2.18. Reporting Violations
-If you believe a forum hosted on FreeFlarum violates these terms, please report it *privately* to the following e-mail address: [info@freeflarum.com](mailto:info@freeflarum.com).
+If you believe a forum hosted on FreeFlarum violates these terms, please report it *privately* to [abuse@freeflarum.com](mailto:abuse@freeflarum.com).
 
 ## 3. Fair Use Policy
 
