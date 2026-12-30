@@ -55,7 +55,7 @@ Users are required to promptly report any security vulnerabilities or bugs found
 FreeFlarum does not support or allow the use of premium (paid) Flarum extensions. For more information, please have a look at our [Guidelines for Submitting an Extension Request](https://support.freeflarum.com/d/71).
 
 ### 2.14. Malicious & spam content
-Forums created with the purpose of hosting malicious software or other kind of malicious spam content, or legitimate forums that contain abundance of unmoderated spam posts, will be removed permanently without prior notice. It is your responsibility to employ extensions that combat spam in order to minimize the amount of malicious content at your forum as much as possible.
+Forums must not be used to spread malicious software, phishing or spam. FreeFlarum may remove forums that are intended for spam or overrun by it, as described in the [Spam](#36-spam) section of the Fair Use Policy.
 
 ### 2.15. Impersonation
 Creating forums that impersonate existing individuals, groups, companies, or FreeFlarum itself is strictly forbidden.
@@ -100,6 +100,19 @@ If your forum grows and FreeFlarum can no longer accommodate it, we encourage yo
 
 The abuse of the service, for example through mass creation of forums that are tied to one individual, is not allowed. You should generally have no need to create more than 5 forums and we are monitoring this. However, if you believe your use case requires having more than 5 forums, we may make an exception.
 
+### 3.6 Spam
+
+FreeFlarum may remove a forum without prior notice if:
+
+- **It is intended for spam.** This includes forums that mainly publish advertisements, promote betting or casino websites, or collect links to improve the search ranking of other websites.
+- **It is overrun by spam.** This applies to forums created for a legitimate purpose too, if spam makes up a large part of their recent content or sign-ups and the administrators don't deal with it.
+
+Instead of removing a forum that is overrun by spam, FreeFlarum may delete the spam and the accounts that posted it.
+
+As the owner of a forum, you are responsible for protecting it from spam. We recommend that you enable a CAPTCHA extension and delete spam accounts regularly. If you no longer have time to moderate your forum, please turn off new sign-ups. Spam on a single forum affects everyone, because e-mails sent to fake accounts can cause e-mail providers to block messages from all FreeFlarum forums.
+
+If you believe that we removed your forum by mistake, please contact us at [info@freeflarum.com](mailto:info@freeflarum.com).
+
 ## 4. Amendments
 
 FreeFlarum reserves the right to modify these Terms and Conditions and Fair Use Policy at any time, with or without prior notice. It is your responsibility to review this document periodically for changes.
@@ -113,4 +126,4 @@ Support: [https://freeflarum.com/support](https://freeflarum.com/support)
 
 ---
 
-Last updated: December 22, 2026
+Last updated: December 30, 2026
